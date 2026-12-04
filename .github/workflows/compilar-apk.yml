@@ -17,6 +17,7 @@ jobs:
           gradle-version: 8.11.1
       - name: Compilar el APK
         run: |
+          # Si subiste el proyecto como .zip, se descomprime aquí
           for z in *.zip; do [ -f "$z" ] && unzip -o -q "$z"; done
           echo "Archivos del repositorio:"
           find . -not -path './.git*' | head -80
